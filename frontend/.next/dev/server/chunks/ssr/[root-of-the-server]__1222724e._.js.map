@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 18, "column": 0}, "map": {"version":3,"sources":["file:///D:/task-tracker/frontend/app/page.tsx"],"sourcesContent":["import Link from 'next/link';\n\nexport default function Home() {\n  return (\n    <div className=\"min-h-screen flex flex-col items-center justify-center\">\n      <h1 className=\"text-5xl font-bold mb-4 text-blue-600\">\n        Welcome to Task Tracker\n      </h1>\n      <p className=\"text-xl text-gray-600 mb-8\">\n        Manage your tasks efficiently and stay organized\n      </p>\n      <div className=\"flex gap-4\">\n        <Link\n          href=\"/signup\"\n          className=\"px-6 py-3 bg-blue-600 text-white rounded-lg hover:bg-blue-700\"\n        >\n          Get Started\n        </Link>\n        <Link\n          href=\"/login\"\n          className=\"px-6 py-3 bg-gray-200 text-gray-800 rounded-lg hover:bg-gray-300\"\n        >\n          Login\n        </Link>\n      </div>\n    </div>\n  );\n}"],"names":[],"mappings":";;;;;AAAA;;;AAEe,SAAS;IACtB,qBACE,8OAAC;QAAI,WAAU;;0BACb,8OAAC;gBAAG,WAAU;0BAAwC;;;;;;0BAGtD,8OAAC;gBAAE,WAAU;0BAA6B;;;;;;0BAG1C,8OAAC;gBAAI,WAAU;;kCACb,8OAAC,0LAAI;wBACH,MAAK;wBACL,WAAU;kCACX;;;;;;kCAGD,8OAAC,0LAAI;wBACH,MAAK;wBACL,WAAU;kCACX;;;;;;;;;;;;;;;;;;AAMT"}}]
+}
